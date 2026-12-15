@@ -138,11 +138,20 @@
   .amt { display:block; color:var(--amt); font-style:italic; margin-top:2px; }
   .src { color:var(--muted); font-size:.9rem; margin-top:40px; }
   a { color:inherit; }
+  .actions { margin:0 0 14px; }
+  .pdf-link { display:inline-flex; align-items:center; gap:6px; padding:5px 11px; border:1px solid var(--rule);
+              border-radius:999px; text-decoration:none; font-size:.9rem; color:var(--ink); background:#fff; }
+  .pdf-link:hover { border-color:var(--amt); color:var(--amt); }
+  .pdf-link svg { width:16px; height:16px; flex:none; }
+  @media print { .actions { display:none; } }
 </style>
 </head>
 <body>
 <main>
   <h1>Brown Butter Miso Gochujang Caramel Cookies</h1>
+  <p class="actions"><a class="pdf-link" href="../pdf/gochujang-caramel-cookies.pdf" download>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9.5 14.5 12 17l2.5-2.5"/></svg>
+    PDF</a></p>
   <p class="lead">Small, chewy cookies made with brown butter and miso, marbled with gochujang caramel and topped with one more dab of it. After a 1-hour chill, the dough can be baked right away, rested overnight, or frozen and baked straight from the freezer.</p>
   <dl class="meta">
     <dt>Yield</dt><dd>about 24 cookies, 25 g each</dd>

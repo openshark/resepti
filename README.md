@@ -23,7 +23,7 @@ Recipes are published two ways:
    - `recipeInstructions`: `HowToSection` → `HowToStep`. Put the amounts in each step's
      `text`, since a step card shows only that step.
    - Write times out plainly (`13 to 15 minutes`) so timers can be detected.
-3. Add `pdf/<slug>.pdf`.
+3. Add `pdf/<slug>.pdf` and point the page's PDF link (under the title) at `../pdf/<slug>.pdf`.
 4. Add the recipe to `index.html` and to the table above.
 
 ## Testing on HomeView
